@@ -1,0 +1,26 @@
+[project]
+name = "workshop-2-python-programming"
+version = "0.1.0"
+description = "Workshop 2: Python Programming with Subroutines, Control Structures, Arrays and Lists"
+authors = [
+    {name = "Student"}
+]
+readme = "README.md"
+requires-python = "^3.11"
+dependencies = [
+    "numpy (>=2.3.3,<3.0.0)",
+    "matplotlib (>=3.10.6,<4.0.0)"
+]
+
+[tool.poetry]
+packages = [{include = "domain"}, {include = "infrastructure"}, {include = "presentation"}]
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.4.2"
+black = "^25.1.0"
+flake8 = "^7.3.0"
+mypy = "^1.18.1"
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
